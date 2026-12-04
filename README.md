@@ -2,7 +2,7 @@
 
 **Student Name: Tafadzwanaishe L. Hove**
 
-Group Number: Group 9**
+Group Number: Group 9
 
 **Title: Development of a Machine Learning-Based Clinical Decision Support System for Predicting Preanalytical Specimen Hemolysis and Supporting Laboratory Specimen-Management Decisions**
 
