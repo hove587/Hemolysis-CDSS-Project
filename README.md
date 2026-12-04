@@ -46,7 +46,7 @@ The model was successfully integrated into an interactive Streamlit CDSS prototy
 ## **PROJECT DELIVERABLES**
 
 *   **Presentation Slides (PDF):** [Click here to view the presentation](https://docs.google.com/presentation/d/1WK6LFPGwNv_tGZpiIvULqIQcvGPG7WlkccTBfCN4zzg/edit?usp=sharing)
-*   **Project Presentation Video:** [Watch the presentation on YouTube](https://docs.google.com/videos/u/0/d/11hnwu9QwN5IOiI-cMl0GtjVCfYEVywKZg-9O7ar57RA/play?usp=chrome_extension_sharing)
+*   **Project Presentation Video:** [ Click here to watch the presentation](https://docs.google.com/videos/u/0/d/11hnwu9QwN5IOiI-cMl0GtjVCfYEVywKZg-9O7ar57RA/play?usp=chrome_extension_sharing)
 *   **Dataset:** [AACC/ADLM Help with Hemolysis Kaggle Dataset](https://www.kaggle.com/competitions/aacc-2023-helpwithhemolysis) 
 
     *(Note: Dataset must be downloaded directly from Kaggle. Place `hemolysis_index_results.csv` and `redraw_thresholds.csv` in the root directory before running the notebook).*
